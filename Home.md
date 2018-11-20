@@ -1,11 +1,11 @@
 Welcome to the Car-Trader wiki!
 
-# Developer Name:
+### Developer Name:
  - Michael Coleman
-# GMIT Number: 
+### GMIT Number: 
  - G00347650
 
-# App Name:
+### App Name:
  - Car-Trader
 
 ## About:
