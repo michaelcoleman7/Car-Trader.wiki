@@ -21,6 +21,12 @@ Mongoose - https://mongoosejs.com/
 Routing is used in order to navigate across the application and it's components.
 Angular Routing Docs - https://angular.io/guide/router
 
+## User Guide - (How to Install)
+ - Clone the repository - https://github.com/michaelcoleman7/Car-Trader
+ - In Car-Trader folder, run -> npm install
+ - In Car-Trader folder, run ng serve in terminal
+ - In another terminal, cd from Car-Trader into the Server folder and run -> node server.js
+
 ## User Guide - (How to Use)
  ## Toolbar 
   - navigation is done via the toolbar via buttons. buttons include listing an advert,viewing adverts and looking at the users adverts. Also a logo button is displayed in the top right navigating back to the homepage.
