@@ -40,19 +40,23 @@ Angular Routing Docs - https://angular.io/guide/router
 
  ### 2. Create Advertisement
   - User must enter in all their cars information as well as a photo(converted and stored as a base 64 string). The user is unable to upload their advertisement if all criteria aren't met.(button hidden until all requirements met). Upon listing the advertisement the user is redirected to the homepage and the advertisement is uploaded to the database.(Note: Email and Password are used when editing/deleting ads and need to be known to user)
+![Create Advertisement](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/create.PNG)
 
  ### 3. View Advertisements
   - User can view all advertisements stored in the database, including those they may have just created.(Note large/very high resolution Images may take longer to upload as upload is based on internet speed and larger/higher res images take up more space and therefore longer to upload)
-
+![Create Advertisement](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/list%20advert.PNG)
  ### 4. Login
   - Users have to verify their email and password if they wish to edit or delete an advertisement, they have associated with their email. if matching details entered, user navigated to user ads component. otherwise message displayed informing them of incorrect login details.
-
+![Login Page](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/login.PNG)
 
  ### 5. User Advertisements
   - User can view their adverts associated with their email, if they have successfully logged in, as well as access to edit and delete their existing adverts. Edit navigates user to Edit component, while delete removes the users ad from the database.
+![List User Advertisements](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/list%20user%20advert.PNG)
 
  ### 6. Edit Advertisements
   - Edit Advertisements allows users to edit the current advert they have chosen and update all of its details.
-
+![Edit Advertisement](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/update.PNG)
+Advert updated in list advertisements
+![Updated Information](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/updated%20advert.PNG)
 
 
