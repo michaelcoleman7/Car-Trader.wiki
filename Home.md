@@ -22,10 +22,10 @@ Routing is used in order to navigate across the application and it's components.
 Angular Routing Docs - https://angular.io/guide/router
 
 ## User Guide - (How to Install)
- - Clone the repository - https://github.com/michaelcoleman7/Car-Trader
- - In Car-Trader folder, run -> npm install   (to install all dependancies)
- - In Car-Trader folder, run ng serve in terminal
- - In another terminal, cd from Car-Trader into the Server folder and run -> node server.js
+  - Clone the repository - https://github.com/michaelcoleman7/Car-Trader
+  - In Car-Trader folder, run -> npm install   (to install all dependancies)
+  - In Car-Trader folder, run ng serve in terminal
+  - In another terminal, cd from Car-Trader into the Server folder and run -> node server.js
 
 ## User Guide - (How to Use)
  ## Toolbar 
