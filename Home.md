@@ -30,6 +30,7 @@ Angular Routing Docs - https://angular.io/guide/router
 ## User Guide - (How to Use)
  ## Toolbar 
   - navigation is done via the toolbar via buttons. buttons include listing an advert,viewing adverts and looking at the users adverts. Also a logo button is displayed in the top right navigating back to the homepage.
+![Toolbar](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/toolbar.PNG)
 
  ## Components
 
