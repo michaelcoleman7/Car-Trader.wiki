@@ -36,6 +36,7 @@ Angular Routing Docs - https://angular.io/guide/router
 
  ### 1. Home
   - Home page is a basic homepage with a an advertisement banner and customer support details if the user is having troubles with their advertisement or have any inquiries.
+![Homepage](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/home.PNG)
 
  ### 2. Create Advertisement
   - User must enter in all their cars information as well as a photo(converted and stored as a base 64 string). The user is unable to upload their advertisement if all criteria aren't met.(button hidden until all requirements met). Upon listing the advertisement the user is redirected to the homepage and the advertisement is uploaded to the database.(Note: Email and Password are used when editing/deleting ads and need to be known to user)
