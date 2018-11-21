@@ -55,8 +55,11 @@ Angular Routing Docs - https://angular.io/guide/router
 
  ### 6. Edit Advertisements
   - Edit Advertisements allows users to edit the current advert they have chosen and update all of its details.
+
 ![Edit Advertisement](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/update.PNG)
-Advert updated in list advertisements
+
+ - Advert updated in list advertisements
+
 ![Updated Information](https://raw.githubusercontent.com/michaelcoleman7/Car-Trader/master/src/Screenshots/updated%20advert.PNG)
 
 
