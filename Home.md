@@ -26,8 +26,8 @@ Angular Routing Docs - https://angular.io/guide/router
   - In Car-Trader folder, run -> npm install   (to install all dependancies)
   - In Car-Trader, run command ng serve
   - In another Terminal window, in Car-Trader folder, run cd Server,then run node server.js
-        ##OR
-  To host app on Server (note: bug when deleting while hosting on server for some reason)
+##OR
+  ###To host app on Server (note: bug when deleting while hosting on server for some reason)
   - In terminal, cd from Car-Trader into the Server folder and run -> node server.js
   - Go to localhost:8081 in a browser url search bar. Application should display.
 
