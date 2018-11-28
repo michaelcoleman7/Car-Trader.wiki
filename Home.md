@@ -28,7 +28,7 @@ Angular Routing Docs - https://angular.io/guide/router
   - In another Terminal window, in Car-Trader folder, run cd Server,then run node server.js
   - Go to localhost:4200 in a browser url search bar. Application should display.
   ### OR
-  **To host app on Server (note: bug when deleting while hosting on server for some reason)**
+  **To host app on Server (note: bug when deleting while hosting on server for some reason,also bug when uploading large image to mongoDB while hosting on server, bugs dont occur using ng serve)**
   - Replace steps 3,4 above with steps below
   - In terminal, cd from Car-Trader into the Server folder and run -> node server.js
   - Go to localhost:8081 in a browser url search bar. Application should display.
